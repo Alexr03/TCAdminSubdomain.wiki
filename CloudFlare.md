@@ -31,3 +31,13 @@ To generate an API token:
 ![](https://images.ctfassets.net/slt3lc6tev37/2ruzBFD4605ihjerLiDgel/446fefd006b89bcd1f5fb3ad5a7651ae/api_token_screenshot.png)
 
 10. Once generated, copy this key and input it into the CloudFlare configuration page on TCAdmin.
+
+
+***
+
+## Allow specific domains
+
+Once you have entered your API key. You need to refresh the page (so the domain boxes update) so you can allow the specific domains on your account to be used by users.
+
+For each domain you wish to allow to be used, move it from the left box into the right box.
+Once you are satisfied, save the configuration. And CloudFlare is now all setup!
